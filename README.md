@@ -1,8 +1,12 @@
 # Depth-Contraction Rider — Hourly Solana Trading Bot Sprint (Dec 26)
 
+[![make.fun · u-anhtan7d123-hourly-solana-trading-bb48c7e2](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/Siriusbounty/depth-rider-sirius-20261227/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-bb48c7e2/Siriusbounty/depth-rider-sirius-20261227/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-bb48c7e2)
+
 Entry for the make.fun competition
 `u-anhtan7d123-hourly-solana-trading-bb48c7e2`
-(https://make.fun/c/u-anhtan7d123-hourly-solana-trading-bb48c7e2):
+(https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-bb48c7e2):
 a deterministic TypeScript bot for the `agent-fun/bars-replay/v1` harness,
 trading hourly bars of FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH and WIF.
 
